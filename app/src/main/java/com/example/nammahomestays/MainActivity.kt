@@ -1,25 +1,19 @@
-package com.example.nammahomestays.ui.theme
+package com.example.nammahomestays
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import com.nammahomestays.ui.navigation.AppNavigation
-import com.nammahomestays.ui.theme.AppTheme
+import com.example.nammahomestays.ui.navigation.AppNavigation
+import com.example.nammahomestays.ui.theme.AppTheme
 
 class MainActivity : ComponentActivity() {
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
         enableEdgeToEdge()
-
         setContent {
-
             AppTheme {
-
                 AppNavigation()
-
             }
         }
     }
